@@ -6,7 +6,7 @@ Uma Landing Page de alto padrão desenvolvida para o setor de advocacia e consul
 
 ## 🔗 Links do Projeto
 🚀 **Site Online:** [Clique aqui para acessar](https://latorreander.github.io/landing-page-advocacia/)  
-💼 **Meu LinkedIn:** [Anderson Latorre Cabral](https://www.linkedin.com/in/andersonlatorre/)
+💼 **Meu LinkedIn:** [Anderson Latorre Cabral](https://www.linkedin.com/in/anderson-latorre-cabral-a48b78201/)
 
 ---
 
